@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chatter Scope</title><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+ <a class="brand" href="/">Chatter<span>Scope<span class="brand-dot">●</span></span></a>
+ <p class="sidebar-caption">入力の間隔を記録・比較</p>
+ <div class="nav-active"><span>◉</span>チャタリング観測</div>
+ <section class="capture-options"><h2>記録する入力</h2>
+  <label>キーボード<select id="keyboard"><option value="fkeys">F13〜F24 ＋ マウス</option><option value="none">マウスのみ</option><option value="all">全キー ＋ マウス</option></select></label>
+  <p id="scope-note" class="muted">通常の文字キーは記録しません。</p>
+  <label>テスト内容<select id="scenario"><option value="single">単発クリック</option><option value="hold">長押し・ドラッグ</option><option value="rapid">意図した連打・二度押し</option><option value="normal">普段の操作</option></select></label>
+  <div class="two-fields"><label>開始まで<select id="delay"><option value="3">3秒</option><option value="5">5秒</option><option value="0">すぐ</option></select></label><label>記録時間<select id="duration"><option value="60">1分</option><option value="120" selected>2分</option><option value="300">5分</option><option value="600">10分</option></select></label></div>
+  <label>メモ<textarea id="note" rows="3" maxlength="500" placeholder="例：左クリックをゆっくり20回"></textarea></label>
+ </section>
+ <div class="session-tools"><button id="history-open" class="text-button">↶ 保存した記録</button><button id="import-open" class="text-button">↥ ログを読み込む</button><input id="import-file" type="file" accept=".json,application/json" hidden><button id="demo" class="text-button">▷ デモで見方を確認</button></div>
+ <div class="sidebar-foot"><span class="privacy-dot"></span>このPCで記録・保存<br><button id="shutdown" class="text-button">アプリを終了</button></div>
+</aside>
+<main>
+ <header><div><div class="eyebrow">INPUT OBSERVATORY</div><h1>チャタリング観測</h1><p>押した瞬間、離した瞬間。その間隔を見比べます。</p></div><div class="connection" id="connection"><span></span>接続中</div></header>
+ <div id="notice" class="notice" role="status" hidden></div>
+ <section class="capture-bar" aria-label="記録操作"><div class="record-status"><span id="status-dot" class="status-dot"></span><div><strong id="record-status">記録を始めましょう</strong><small id="record-detail">開始ボタンを押してから、入力を観測します。</small></div></div><div class="timer" id="timer">00:00.000</div><button id="start" class="primary">● 記録開始</button><button id="stop" class="secondary" disabled>■ 停止・保存</button></section>
+ <section class="timeline-panel">
+  <div class="section-head"><div><h2>入力タイムライン</h2><p id="view-status">右から現れ、時間とともに左へ流れます。</p></div><div class="legend"><span><b class="legend-down">●</b>押す</span><span><b class="legend-up">○</b>離す</span><span><b class="legend-candidate">◉</b>候補</span><span><b>▬</b>保持</span></div></div>
+  <div class="timeline-tools"><label>観測系統<select id="stream"><option value="windows">Windows入力（AHK比較用）</option><option value="raw">Raw Input（機器別）</option></select></label><label>機器<select id="device"><option value="all">すべて</option></select></label><label>入力<select id="control"><option value="all">すべて</option></select></label><label>表示幅<select id="window"><option value="100">100ms</option><option value="500">500ms</option><option value="1000">1秒</option><option value="3000" selected>3秒</option><option value="10000">10秒</option><option value="30000">30秒</option><option value="60000">60秒</option></select></label><button id="freeze" class="secondary">表示を止める</button></div>
+  <div class="canvas-scroll" id="canvas-wrap"><canvas id="timeline" aria-label="入力の押下・解放と保持時間のタイムライン"></canvas><div id="chart-tooltip" class="chart-tooltip" hidden></div></div>
+  <div class="scrubber"><span id="range-label">0.000 – 3.000 s</span><input id="seek" type="range" min="0" max="1" step="1" value="1" aria-label="表示時刻"><button id="live" class="text-button">現在へ ↗</button></div>
+  <div class="test-pad" id="test-pad" tabindex="0" role="button" aria-label="入力テスト領域"><span id="pad-icon">◎</span><div><strong>ここでクリック・長押し・ドラッグ</strong><small>記録中は別のアプリ上の入力も観測します。入力を抑止する機能はありません。</small></div><span id="pad-state">TEST AREA</span></div>
+  <p class="stream-note" id="stream-note">Windows入力は機器を区別しません。Raw Inputとは別々に集計します。</p>
+ </section>
+ <section class="analysis-controls"><div><h2>短い間隔を探す</h2><p>候補には意図した連打も含まれます。間隔だけで故障とは判断できません。</p></div><label class="threshold-label">候補のしきい値 <output id="threshold-value">20 ms</output><input id="threshold" type="range" min="1" max="100" step="1" value="20"></label><div class="filter-checks"><label><input id="injected" type="checkbox">注入入力も含める</label><label><input id="visible-only" type="checkbox">表示区間のみ集計</label></div></section>
+ <div class="metrics"><article><span>押下</span><strong id="total-down">0<small>回</small></strong><p>キーリピートを除く</p></article><article class="candidate-metric"><span>短い間隔・重複Down</span><strong id="total-candidates">0<small>候補</small></strong><p>手動分類を含む抽出件数</p></article><article><span>最短 Up → Down</span><strong id="minimum-gap">—<small>ms</small></strong><p>離してから再び押すまで</p></article><article><span>キーリピート</span><strong id="total-repeat">0<small>回</small></strong><p>保持中の繰り返しは別集計</p></article></div>
+ <div class="analysis-grid"><section class="panel"><div class="section-head"><h2>ボタン・キー別</h2><span id="summary-scope" class="muted">全記録</span></div><div class="table-scroll"><table><thead><tr><th>入力 / 機器</th><th>Down</th><th>Up</th><th>候補</th><th>最短間隔</th><th>保持 中央値</th></tr></thead><tbody id="summary-rows"></tbody></table></div><p id="anomalies" class="muted">まだ記録がありません。</p></section><section class="panel"><h2>再押下までの間隔</h2><p class="muted">Up → Down の分布</p><canvas id="histogram" aria-label="再押下間隔のヒストグラム"></canvas><div id="threshold-counts" class="threshold-counts"></div></section></div>
+ <section class="panel candidates-panel"><div class="section-head"><div><h2>候補を見直す</h2><p id="candidate-count">候補を選ぶと、前後の波形を拡大します。</p></div><div class="exports"><button id="csv" class="secondary">CSV</button><button id="report" class="secondary">AHK用集計</button><button id="session-export" class="primary soft">ログ一式</button></div></div><div class="table-scroll"><table><thead><tr><th>時刻</th><th>入力</th><th>Up → Down</th><th>Down → Down</th><th>抽出理由</th><th>手動分類</th><th></th></tr></thead><tbody id="candidate-rows"></tbody></table></div><details><summary>直近の押下・解放ログ</summary><pre id="recent-log">記録前です。</pre></details></section>
+ <footer><span id="storage">記録終了時にセッションを自動保存します。</span><span>ホスト受信時刻 · 機械接点の直接測定ではありません</span></footer>
+</main>
+<dialog id="history-dialog"><div class="section-head"><h2>保存した記録</h2><button id="history-close" class="icon-button" aria-label="閉じる">×</button></div><div id="history-list"></div></dialog>
+</body></html>

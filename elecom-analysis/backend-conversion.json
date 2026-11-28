@@ -1,0 +1,68 @@
+[
+  {
+    "Key": "KB_F12",
+    "Exists": true,
+    "DriverFunction": "KEY_F12",
+    "Number": 8315,
+    "ConvertedData": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8315,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Key": "KB_F13",
+    "Exists": true,
+    "DriverFunction": "KEY_F13",
+    "Number": 8316,
+    "ConvertedData": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8316,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Key": "KB_F24",
+    "Exists": true,
+    "DriverFunction": "KEY_F24",
+    "Number": 8327,
+    "ConvertedData": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8327,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

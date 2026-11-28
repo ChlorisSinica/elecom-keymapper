@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+/sessions/
+/browser-session.json
+/browser-session.lock
+/browser-session.json.tmp
+/validation/*.png
+/validation/browser.json

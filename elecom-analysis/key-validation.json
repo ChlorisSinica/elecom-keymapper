@@ -1,0 +1,20 @@
+[
+  {
+    "key": "F12",
+    "inputMap": true,
+    "configAccepted": true,
+    "afterMapCorrection": true
+  },
+  {
+    "key": "F13",
+    "inputMap": false,
+    "configAccepted": false,
+    "afterMapCorrection": true
+  },
+  {
+    "key": "F24",
+    "inputMap": false,
+    "configAccepted": false,
+    "afterMapCorrection": true
+  }
+]

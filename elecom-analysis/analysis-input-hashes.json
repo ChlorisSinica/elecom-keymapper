@@ -1,0 +1,42 @@
+[
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\DeviceControl.dll",
+    "sha256": "90a40d8c39c817eaa5a4d695d0b18bb8133b751009d4dbc43364a3547cabe925",
+    "size": 176264
+  },
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\HardwareService.dll",
+    "sha256": "f3e9bfe993248fa980d4c3b066f922f6dbe704fa3825b07f484915f64e209e54",
+    "size": 368776
+  },
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\DeviceControlPropertyCollector.dll",
+    "sha256": "adc3a025c2b72c1525f77cce529e33f7b31b71f490378d3dca1dbea77cb53f8d",
+    "size": 46216
+  },
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\DeviceSettingReader.dll",
+    "sha256": "03474593b617b40e2f2014a1d111a1447217de6090ac211f1bd73a830ae8121b",
+    "size": 29832
+  },
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\MacroInputProcess.dll",
+    "sha256": "64756acd55849aac56a045480bcc757413280c122a22d8753be4185beb52b8aa",
+    "size": 37000
+  },
+  {
+    "path": "C:\\Program Files\\ELECOM\\MouseAssistant\\resources\\app.asar",
+    "sha256": "85c674000a3378830a0746b0115d24df3709f0a731e922dc8bbfafd2ddf79273",
+    "size": 85658526
+  },
+  {
+    "path": "elecom-analysis\\vendor\\fw_update_manifest.json",
+    "sha256": "18c69390e3a2b219063b859f2927707676156424a604dda1753824c3f670915e",
+    "size": 2520
+  },
+  {
+    "path": "elecom-analysis\\tools\\decompiler\\ICSharpCode.Decompiler.dll",
+    "sha256": "78bf24f81e00b2cab49033d42c99ae59d149c87cc1d2b6902c48b88b9abeb3b8",
+    "size": 2651136
+  }
+]

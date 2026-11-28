@@ -1,0 +1,3754 @@
+[
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LAlt",
+      "Down KB_Left",
+      "Up KB_Left",
+      "Up KB_LAlt"
+    ],
+    "meta": "back",
+    "number": 1025,
+    "converted": [
+      8356,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8229,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LAlt",
+      "Down KB_Right",
+      "Up KB_Right",
+      "Up KB_LAlt"
+    ],
+    "meta": "forward",
+    "number": 1026,
+    "converted": [
+      8356,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8231,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_C",
+      "Up KB_C",
+      "Up KB_LCtrl"
+    ],
+    "meta": "copy",
+    "number": 1027,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8259,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_V",
+      "Up KB_V",
+      "Up KB_LCtrl"
+    ],
+    "meta": "paste",
+    "number": 1028,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8278,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_X",
+      "Up KB_X",
+      "Up KB_LCtrl"
+    ],
+    "meta": "cut",
+    "number": 1029,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8280,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_Z",
+      "Up KB_Z",
+      "Up KB_LCtrl"
+    ],
+    "meta": "undo",
+    "number": 1030,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8282,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_Y",
+      "Up KB_Y",
+      "Up KB_LCtrl"
+    ],
+    "meta": "redo",
+    "number": 1031,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8281,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_S",
+      "Up KB_S",
+      "Up KB_LCtrl"
+    ],
+    "meta": "save",
+    "number": 1032,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8275,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_P",
+      "Up KB_P",
+      "Up KB_LCtrl"
+    ],
+    "meta": "printer",
+    "number": 1033,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8272,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Down KB_Up",
+      "Up KB_Up",
+      "Up KB_LGUI"
+    ],
+    "meta": "maximumWindow",
+    "number": 1034,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8230,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Down KB_Down",
+      "Up KB_Down",
+      "Up KB_LGUI"
+    ],
+    "meta": "minimumWindow",
+    "number": 1035,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8232,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_W",
+      "Up KB_W",
+      "Up KB_LCtrl"
+    ],
+    "meta": "closeWindow",
+    "number": 1036,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8279,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RAlt",
+      "Down KB_F4",
+      "Up KB_F4",
+      "Up KB_RAlt"
+    ],
+    "meta": "closeApp",
+    "number": 1037,
+    "converted": [
+      8357,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8307,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_;",
+      "Up KB_;",
+      "Up KB_LCtrl"
+    ],
+    "meta": "zoomIn",
+    "number": 1038,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8378,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_-",
+      "Up KB_-",
+      "Up KB_LCtrl"
+    ],
+    "meta": "zoomOut",
+    "number": 1039,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8381,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Down KB_I",
+      "Up KB_I",
+      "Up KB_LGUI"
+    ],
+    "meta": "openOsSetting",
+    "number": 1040,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8265,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Down KB_E",
+      "Up KB_E",
+      "Up KB_LGUI"
+    ],
+    "meta": "folderApp",
+    "number": 1041,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8261,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RAlt",
+      "Down KB_Tab",
+      "Up KB_Tab",
+      "Up KB_RAlt"
+    ],
+    "meta": "applicationSwitcher",
+    "number": 1042,
+    "converted": [
+      8357,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8201,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "controlPanel",
+    "number": 1043,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "Spotlight",
+    "number": 1044,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "openSafari",
+    "number": 1045,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Down KB_Tab",
+      "Up KB_Tab",
+      "Up KB_LGUI"
+    ],
+    "meta": "openTaskView",
+    "number": 1046,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8201,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LShift",
+      "Down KB_LGUI",
+      "Down KB_F23",
+      "Up KB_F23",
+      "Up KB_LGUI",
+      "Up KB_LShift"
+    ],
+    "meta": "LaunchAI",
+    "number": 1047,
+    "converted": [
+      8352,
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8326,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LAlt",
+      "Down KB_Spacebar",
+      "Up KB_Spacebar",
+      "Up KB_LAlt"
+    ],
+    "meta": "launchChatGPT",
+    "number": 1048,
+    "converted": [
+      8356,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8224,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Down KB_LAlt",
+      "Down KB_Spacebar",
+      "Up KB_Spacebar",
+      "Up KB_LAlt",
+      "Up KB_LCtrl"
+    ],
+    "meta": "launchClaude",
+    "number": 1049,
+    "converted": [
+      8354,
+      8356,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8224,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "MissionControl",
+    "number": 1050,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "AppExpose",
+    "number": 1051,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "moveLeftWorkspace",
+    "number": 1052,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [],
+    "meta": "moveRightWorkspace",
+    "number": 1053,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_A",
+      "Up KB_A"
+    ],
+    "meta": "KB_A",
+    "number": 65281,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8257,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_B",
+      "Up KB_B"
+    ],
+    "meta": "KB_B",
+    "number": 65282,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8258,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_C",
+      "Up KB_C"
+    ],
+    "meta": "KB_C",
+    "number": 65283,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8259,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_D",
+      "Up KB_D"
+    ],
+    "meta": "KB_D",
+    "number": 65284,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8260,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_E",
+      "Up KB_E"
+    ],
+    "meta": "KB_E",
+    "number": 65285,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8261,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F",
+      "Up KB_F"
+    ],
+    "meta": "KB_F",
+    "number": 65286,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8262,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_G",
+      "Up KB_G"
+    ],
+    "meta": "KB_G",
+    "number": 65287,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8263,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_H",
+      "Up KB_H"
+    ],
+    "meta": "KB_H",
+    "number": 65288,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8264,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_I",
+      "Up KB_I"
+    ],
+    "meta": "KB_I",
+    "number": 65289,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8265,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_J",
+      "Up KB_J"
+    ],
+    "meta": "KB_J",
+    "number": 65290,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8266,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_K",
+      "Up KB_K"
+    ],
+    "meta": "KB_K",
+    "number": 65291,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8267,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_L",
+      "Up KB_L"
+    ],
+    "meta": "KB_L",
+    "number": 65292,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8268,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_M",
+      "Up KB_M"
+    ],
+    "meta": "KB_M",
+    "number": 65293,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8269,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_N",
+      "Up KB_N"
+    ],
+    "meta": "KB_N",
+    "number": 65294,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8270,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_O",
+      "Up KB_O"
+    ],
+    "meta": "KB_O",
+    "number": 65295,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8271,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_P",
+      "Up KB_P"
+    ],
+    "meta": "KB_P",
+    "number": 65296,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8272,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Q",
+      "Up KB_Q"
+    ],
+    "meta": "KB_Q",
+    "number": 65297,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8273,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_R",
+      "Up KB_R"
+    ],
+    "meta": "KB_R",
+    "number": 65298,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8274,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_S",
+      "Up KB_S"
+    ],
+    "meta": "KB_S",
+    "number": 65299,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8275,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_T",
+      "Up KB_T"
+    ],
+    "meta": "KB_T",
+    "number": 65300,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8276,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_U",
+      "Up KB_U"
+    ],
+    "meta": "KB_U",
+    "number": 65301,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8277,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_V",
+      "Up KB_V"
+    ],
+    "meta": "KB_V",
+    "number": 65302,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8278,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_W",
+      "Up KB_W"
+    ],
+    "meta": "KB_W",
+    "number": 65303,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8279,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_X",
+      "Up KB_X"
+    ],
+    "meta": "KB_X",
+    "number": 65304,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8280,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Y",
+      "Up KB_Y"
+    ],
+    "meta": "KB_Y",
+    "number": 65305,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8281,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Z",
+      "Up KB_Z"
+    ],
+    "meta": "KB_Z",
+    "number": 65306,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8282,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_0",
+      "Up KB_0"
+    ],
+    "meta": "KB_0",
+    "number": 65307,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8240,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_1",
+      "Up KB_1"
+    ],
+    "meta": "KB_1",
+    "number": 65308,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8241,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_2",
+      "Up KB_2"
+    ],
+    "meta": "KB_2",
+    "number": 65309,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8242,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_3",
+      "Up KB_3"
+    ],
+    "meta": "KB_3",
+    "number": 65310,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8243,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_4",
+      "Up KB_4"
+    ],
+    "meta": "KB_4",
+    "number": 65311,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8244,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_5",
+      "Up KB_5"
+    ],
+    "meta": "KB_5",
+    "number": 65312,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8245,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_6",
+      "Up KB_6"
+    ],
+    "meta": "KB_6",
+    "number": 65313,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8246,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_7",
+      "Up KB_7"
+    ],
+    "meta": "KB_7",
+    "number": 65314,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8247,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_8",
+      "Up KB_8"
+    ],
+    "meta": "KB_8",
+    "number": 65315,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8248,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_9",
+      "Up KB_9"
+    ],
+    "meta": "KB_9",
+    "number": 65316,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8249,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Enter",
+      "Up KB_Enter"
+    ],
+    "meta": "KB_Enter",
+    "number": 65317,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8205,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Escape",
+      "Up KB_Escape"
+    ],
+    "meta": "KB_Escape",
+    "number": 65318,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8219,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Backspace",
+      "Up KB_Backspace"
+    ],
+    "meta": "KB_Backspace",
+    "number": 65319,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8200,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Tab",
+      "Up KB_Tab"
+    ],
+    "meta": "KB_Tab",
+    "number": 65320,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8201,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Spacebar",
+      "Up KB_Spacebar"
+    ],
+    "meta": "KB_Spacebar",
+    "number": 65321,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8224,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_-",
+      "Up KB_-"
+    ],
+    "meta": "KB_-",
+    "number": 65322,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8381,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_^",
+      "Up KB_^"
+    ],
+    "meta": "KB_^",
+    "number": 65323,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8379,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_@",
+      "Up KB_@"
+    ],
+    "meta": "KB_@",
+    "number": 65324,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8411,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_[",
+      "Up KB_["
+    ],
+    "meta": "KB_[",
+    "number": 65325,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8413,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_]",
+      "Up KB_]"
+    ],
+    "meta": "KB_]",
+    "number": 65326,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8412,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_BackslashAnd|",
+      "Up KB_BackslashAnd"
+    ],
+    "meta": "KB_BackslashAnd",
+    "number": 65327,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8370,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_;",
+      "Up KB_;"
+    ],
+    "meta": "KB_;",
+    "number": 65328,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8378,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_:",
+      "Up KB_:"
+    ],
+    "meta": "KB_:",
+    "number": 65329,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8414,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": false,
+    "commands": [
+      "Down GraveAccentAndTilde",
+      "Up GraveAccentAndTilde"
+    ],
+    "meta": "GraveAccentAndTilde",
+    "number": 65330,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_,",
+      "Up KB_,"
+    ],
+    "meta": "KB_,",
+    "number": 65331,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8380,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_.",
+      "Up KB_."
+    ],
+    "meta": "KB_.",
+    "number": 65332,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8382,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_/",
+      "Up KB_/"
+    ],
+    "meta": "KB_/",
+    "number": 65333,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8383,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F1",
+      "Up KB_F1"
+    ],
+    "meta": "KB_F1",
+    "number": 65334,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8304,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F2",
+      "Up KB_F2"
+    ],
+    "meta": "KB_F2",
+    "number": 65335,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8305,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F3",
+      "Up KB_F3"
+    ],
+    "meta": "KB_F3",
+    "number": 65336,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8306,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F4",
+      "Up KB_F4"
+    ],
+    "meta": "KB_F4",
+    "number": 65337,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8307,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F5",
+      "Up KB_F5"
+    ],
+    "meta": "KB_F5",
+    "number": 65338,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8308,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F6",
+      "Up KB_F6"
+    ],
+    "meta": "KB_F6",
+    "number": 65339,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8309,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F7",
+      "Up KB_F7"
+    ],
+    "meta": "KB_F7",
+    "number": 65340,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8310,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F8",
+      "Up KB_F8"
+    ],
+    "meta": "KB_F8",
+    "number": 65341,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8311,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F9",
+      "Up KB_F9"
+    ],
+    "meta": "KB_F9",
+    "number": 65342,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8312,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F10",
+      "Up KB_F10"
+    ],
+    "meta": "KB_F10",
+    "number": 65343,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8313,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F11",
+      "Up KB_F11"
+    ],
+    "meta": "KB_F11",
+    "number": 65344,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8314,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F12",
+      "Up KB_F12"
+    ],
+    "meta": "KB_F12",
+    "number": 65345,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8315,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_PrintScreen",
+      "Up KB_PrintScreen"
+    ],
+    "meta": "KB_PrintScreen",
+    "number": 65346,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8236,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_ScrollLock",
+      "Up KB_ScrollLock"
+    ],
+    "meta": "KB_ScrollLock",
+    "number": 65347,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8337,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Pause",
+      "Up KB_Pause"
+    ],
+    "meta": "KB_Pause",
+    "number": 65348,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8211,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Insert",
+      "Up KB_Insert"
+    ],
+    "meta": "KB_Insert",
+    "number": 65349,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8237,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Home",
+      "Up KB_Home"
+    ],
+    "meta": "KB_Home",
+    "number": 65350,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8228,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_PgUp",
+      "Up KB_PgUp"
+    ],
+    "meta": "KB_PgUp",
+    "number": 65351,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8225,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Delete",
+      "Up KB_Delete"
+    ],
+    "meta": "KB_Delete",
+    "number": 65352,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8238,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_PgDn",
+      "Up KB_PgDn"
+    ],
+    "meta": "KB_PgDn",
+    "number": 65353,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8226,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Right",
+      "Up KB_Right"
+    ],
+    "meta": "KB_Right",
+    "number": 65354,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8231,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Left",
+      "Up KB_Left"
+    ],
+    "meta": "KB_Left",
+    "number": 65355,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8229,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Down",
+      "Up KB_Down"
+    ],
+    "meta": "KB_Down",
+    "number": 65356,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8232,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Up",
+      "Up KB_Up"
+    ],
+    "meta": "KB_Up",
+    "number": 65357,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8230,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_NumLock",
+      "Up KB_NumLock"
+    ],
+    "meta": "KB_NumLock",
+    "number": 65358,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8336,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_/",
+      "Up KP_"
+    ],
+    "meta": "KP_",
+    "number": 65359,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8303,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_*",
+      "Up KP_"
+    ],
+    "meta": "KP_",
+    "number": 65360,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8298,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_-",
+      "Up KP_"
+    ],
+    "meta": "KP_",
+    "number": 65361,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8301,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_+",
+      "Up KP_"
+    ],
+    "meta": "KP_",
+    "number": 65362,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8299,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_Enter",
+      "Up KP_Enter"
+    ],
+    "meta": "KP_Enter",
+    "number": 65363,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8300,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_1",
+      "Up KP_1"
+    ],
+    "meta": "KP_1",
+    "number": 65364,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8289,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_2",
+      "Up KP_2"
+    ],
+    "meta": "KP_2",
+    "number": 65365,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8290,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_3",
+      "Up KP_3"
+    ],
+    "meta": "KP_3",
+    "number": 65366,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8291,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_4",
+      "Up KP_4"
+    ],
+    "meta": "KP_4",
+    "number": 65367,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8292,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_5",
+      "Up KP_5"
+    ],
+    "meta": "KP_5",
+    "number": 65368,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8293,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_6",
+      "Up KP_6"
+    ],
+    "meta": "KP_6",
+    "number": 65369,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8294,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_7",
+      "Up KP_7"
+    ],
+    "meta": "KP_7",
+    "number": 65370,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8295,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_8",
+      "Up KP_8"
+    ],
+    "meta": "KP_8",
+    "number": 65371,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8296,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_9",
+      "Up KP_9"
+    ],
+    "meta": "KP_9",
+    "number": 65372,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8297,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_0",
+      "Up KP_0"
+    ],
+    "meta": "KP_0",
+    "number": 65373,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8288,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KP_.",
+      "Up KP_."
+    ],
+    "meta": "KP_.",
+    "number": 65374,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8302,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_NonUSBackslashAnd|",
+      "Up KB_NonUSBackslashAnd"
+    ],
+    "meta": "KB_NonUSBackslashAnd",
+    "number": 65375,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8418,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_App",
+      "Up KB_App"
+    ],
+    "meta": "KB_App",
+    "number": 65376,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8285,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_BackslashAnd_",
+      "Up KB_BackslashAnd_"
+    ],
+    "meta": "KB_BackslashAnd_",
+    "number": 65377,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8370,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_KanaMode",
+      "Up KB_KanaMode"
+    ],
+    "meta": "KB_KanaMode",
+    "number": 65378,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8213,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_Convert",
+      "Up KB_Convert"
+    ],
+    "meta": "KB_Convert",
+    "number": 65379,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8220,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_NonConvert",
+      "Up KB_NonConvert"
+    ],
+    "meta": "KB_NonConvert",
+    "number": 65380,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8221,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LCtrl",
+      "Up KB_LCtrl"
+    ],
+    "meta": "KB_LCtrl",
+    "number": 65381,
+    "converted": [
+      8354,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LShift",
+      "Up KB_LShift"
+    ],
+    "meta": "KB_LShift",
+    "number": 65382,
+    "converted": [
+      8352,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LAlt",
+      "Up KB_LAlt"
+    ],
+    "meta": "KB_LAlt",
+    "number": 65383,
+    "converted": [
+      8356,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_LGUI",
+      "Up KB_LGUI"
+    ],
+    "meta": "KB_LGUI",
+    "number": 65384,
+    "converted": [
+      8283,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RCtrl",
+      "Up KB_RCtrl"
+    ],
+    "meta": "KB_RCtrl",
+    "number": 65385,
+    "converted": [
+      8355,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RShift",
+      "Up KB_RShift"
+    ],
+    "meta": "KB_RShift",
+    "number": 65386,
+    "converted": [
+      8353,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RAlt",
+      "Up KB_RAlt"
+    ],
+    "meta": "KB_RAlt",
+    "number": 65387,
+    "converted": [
+      8357,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_RGUI",
+      "Up KB_RGUI"
+    ],
+    "meta": "KB_RGUI",
+    "number": 65388,
+    "converted": [
+      8284,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F13",
+      "Up KB_F13"
+    ],
+    "meta": "KB_F13",
+    "number": 65389,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8316,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F14",
+      "Up KB_F14"
+    ],
+    "meta": "KB_F14",
+    "number": 65390,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8317,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F15",
+      "Up KB_F15"
+    ],
+    "meta": "KB_F15",
+    "number": 65391,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8318,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F16",
+      "Up KB_F16"
+    ],
+    "meta": "KB_F16",
+    "number": 65392,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8319,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F17",
+      "Up KB_F17"
+    ],
+    "meta": "KB_F17",
+    "number": 65393,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8320,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F18",
+      "Up KB_F18"
+    ],
+    "meta": "KB_F18",
+    "number": 65394,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8321,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F19",
+      "Up KB_F19"
+    ],
+    "meta": "KB_F19",
+    "number": 65395,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8322,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F20",
+      "Up KB_F20"
+    ],
+    "meta": "KB_F20",
+    "number": 65396,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8323,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F21",
+      "Up KB_F21"
+    ],
+    "meta": "KB_F21",
+    "number": 65397,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8324,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F22",
+      "Up KB_F22"
+    ],
+    "meta": "KB_F22",
+    "number": 65398,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8325,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F23",
+      "Up KB_F23"
+    ],
+    "meta": "KB_F23",
+    "number": 65399,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8326,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "nonzero": true,
+    "commands": [
+      "Down KB_F24",
+      "Up KB_F24"
+    ],
+    "meta": "KB_F24",
+    "number": 65400,
+    "converted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8327,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

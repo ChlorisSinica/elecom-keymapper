@@ -1,0 +1,33 @@
+# Python and local browser sessions
+__pycache__/
+*.py[cod]
+browser-session.json
+browser-session.lock
+browser-session.json.tmp
+
+# Key assignments, input recordings, and per-machine shortcuts
+/elecom-keymapper/*.lnk
+/elecom-keymapper/backups/
+/elecom-keymapper/support-backups/
+/elecom-keymapper/operations/
+/elecom-keymapper/jobs/
+/elecom-keymapper/key-tests/
+/elecom-keymapper/validation/*
+!/elecom-keymapper/validation/*.md
+!/elecom-keymapper/validation/backend-conversion*.json
+!/elecom-keymapper/validation/catalog-conversion*.json
+
+# Machine-specific captures and locally generated analysis material
+/elecom-analysis/sessions/
+/elecom-analysis/validation-sessions/
+/elecom-analysis/dpi-capture-*.json
+/elecom-analysis/dpi-hid-interfaces.json
+/elecom-analysis/hid-caps.json
+/elecom-analysis/usb-target.json
+/elecom-analysis/usb-preparation.json
+/elecom-analysis/device-definition.json
+/elecom-analysis/decompiled/
+/elecom-analysis/extracted/
+/elecom-analysis/native/
+/elecom-analysis/vendor/
+/elecom-analysis/tools/

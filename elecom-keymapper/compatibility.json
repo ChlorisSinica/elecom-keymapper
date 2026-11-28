@@ -1,0 +1,36 @@
+{
+  "_comment": "Mouse Assistant versions whose files were verified for the additive F13-F24 preset route. Add a new entry only after re-running the checks listed in README.",
+  "versions": [
+    {
+      "version": "6.1.7",
+      "verified_utc": "2026-09-11T05:51:11.551830+00:00",
+      "sha256": {
+        "ShortcutDefinitionReader.dll": "623bf4ae31f1d34106f21e0ff859c5413fc105135e9eb83d295500fb329d0bda",
+        "MacroInputProcess.dll": "64756acd55849aac56a045480bcc757413280c122a22d8753be4185beb52b8aa",
+        "DeviceControlPropertyCollector.dll": "adc3a025c2b72c1525f77cce529e33f7b31b71f490378d3dca1dbea77cb53f8d",
+        "UserSettingReader.dll": "c0121a78c67634bbe9d21f12e00e3cebbab8b9894b00f95618bbc7ce909316cf",
+        "resources/app.asar": "85c674000a3378830a0746b0115d24df3709f0a731e922dc8bbfafd2ddf79273"
+      }
+    },
+    {
+      "version": "6.4.0",
+      "verified_utc": "2026-11-05T23:37:05.054959+00:00",
+      "evidence": [
+        "ShortcutDefinitionReader / UserSettingReader: decompiled code identical to 6.1.7 except assembly version",
+        "FunctionSettingBuilder.CreateFunction: numbers outside SettingFunctionNumber still resolve through InputKeyLoader.SearchFunctionInputKey; enum unchanged",
+        "MacroInputProcess KeyNameToDriverFuncMap F-key entries and MultiInputConverter.ToMappFunctionConfigData unchanged",
+        "Check-Backend.ps1: F13-F24 output identical to 6.1.7 (validation/backend-conversion-6.4.0.json)",
+        "Check-Catalog.ps1: all 149 definitions identical to 6.1.7; 65330 still converts to zeros (validation/catalog-conversion-6.4.0.json)",
+        "app.asar 6.4.0: Function.canUse still only requires number > 0",
+        "devicesetting M-XGx50MB (pid 317) definition identical; settings file layout unchanged apart from profile.hw_device"
+      ],
+      "sha256": {
+        "ShortcutDefinitionReader.dll": "964c03f3da0e8e4d5a6b651c1aa3a29a6cb672adc7592954fd546b58ca328f85",
+        "MacroInputProcess.dll": "52bb3496ec0fb2540e254008c0e07bb8460ebc59ed8d80cd1de23d2141d7abde",
+        "DeviceControlPropertyCollector.dll": "8236ee2feaf36d15374eec698ad1b90a8a9e2b2b56e1090b3c1a8ce867ed371f",
+        "UserSettingReader.dll": "a72a78c327350f9a4fbfd7e7f1775985c3b84fb9f21067167cc8291f17fd4a7a",
+        "resources/app.asar": "0b4fd84257fb4522447b1bdf2d5dbed75a08d75468640f493a435b5262080746"
+      }
+    }
+  ]
+}
