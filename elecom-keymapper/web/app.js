@@ -295,6 +295,16 @@ function updateControls() {
   $('download-events').disabled = !connected || stopped || !state?.test.folder;
   $('download-summary').disabled = !connected || stopped || !state?.test.summary;
   $('shutdown').disabled = stopped || busy || !connected;
+  $('manufacturer-start').disabled = !connected || stopped || busy || testing || !state || state.read_only;
+}
+// Returns true when Mouse Assistant is stopped and nothing is about to start it.
+function renderManufacturer() {
+  const running = connected ? state?.manufacturer?.running : null, operation = state?.operation;
+  const starting = running === false && operation?.status === 'running' && ['apply','start'].includes(operation.action);
+  $('manufacturer-status').textContent = 'Mouse Assistant ' + (starting ? '起動中…' : running === true ? '動作中' : running === false ? '停止中' : '状態不明');
+  $('manufacturer-dot').className = 'online-dot' + (running === true ? '' : running === false && !starting ? ' stopped' : ' unknown');
+  $('manufacturer-start').hidden = running !== false || starting;
+  return running === false && !starting;
 }
 async function refresh() {
   if (polling || stopped) return;
@@ -314,15 +324,17 @@ async function refresh() {
     $('connection').textContent = state.sync ? '無線受信機 ＋ Bluetooth · 同期' : '無線受信機の保存設定';
     $('support-description').textContent = state.support_ready ? 'F13〜F24の定義は準備済みです。' : '初回のみ必要です。メーカーのキー定義へ追加します。実行するとWindowsの管理者確認が表示されます。';
     $('install').textContent = state.support_ready ? '準備済み ✓' : '利用準備を実行';
-    $('app-version').replaceChildren('EX-G Launcher · 1.2', element('br'), 'Mouse Assistant ' + (state.ma_version || '未確認の版'));
-    const warnings = [state.compatibility_error,!state.enabled && 'Mouse Assistantの割り当て機能が無効です。メーカーアプリで有効にしてください。',
+    $('app-version').replaceChildren('EX-G Launcher · 1.3', element('br'), 'Mouse Assistant ' + (state.ma_version || '未確認の版'));
+    const manufacturerStopped = renderManufacturer();
+    const warnings = [manufacturerStopped && 'Mouse Assistantが起動していないため、割り当てたボタンは動作しません。' + (state.read_only ? '' : '上の「起動」で起動できます。'),
+      state.compatibility_error,!state.enabled && 'Mouse Assistantの割り当て機能が無効です。メーカーアプリで有効にしてください。',
       state.extended_missing && 'F13〜F24を使う割り当てがありますが、追加定義がありません（Mouse Assistantの更新で元に戻った可能性があります）。「利用準備・設定」から利用準備を再実行してください。',
       state.read_only && '検証モード：実設定の変更は実行しません。'].filter(Boolean);
     $('compatibility').hidden = !warnings.length; $('compatibility').textContent = warnings.join('\n');
     const operation = state.operation, stamp = operation ? operation.id + ':' + operation.status : '';
     if (stamp && stamp !== operationSeen) {
       operationSeen = stamp;
-      if (operation.status === 'running') notify(operation.action === 'apply' ? '設定を保存し、Mouse Assistantを再起動しています…' : 'Windowsの管理者確認後にキー定義を更新します…');
+      if (operation.status === 'running') notify({apply:'設定を保存し、Mouse Assistantを再起動しています…',start:'Mouse Assistantを起動しています…'}[operation.action] || 'Windowsの管理者確認後にキー定義を更新します…');
       else if (operation.status === 'error') notify(operation.message,true);
       else {
         notify(operation.result.message);
@@ -336,7 +348,7 @@ async function refresh() {
     }
     renderHistory(); renderTest(); updateControls();
   } catch (error) {
-    connected = false; connectionError = true; invalidate();
+    connected = false; connectionError = true; invalidate(); renderManufacturer();
     $('connection-status').textContent = 'ローカルアプリに接続できません';
     notify('接続または設定の読み取りに失敗しました。再読込で確認できます。\n' + error.message,true); updateControls();
   } finally { polling = false; }
@@ -383,6 +395,7 @@ $('apply').addEventListener('click', () => act(async () => {
 }));
 $('install').addEventListener('click', () => act(async () => { await api('/api/support',{action:'install'}); $('settings-dialog').close(); }));
 $('remove').addEventListener('click', () => act(async () => { await api('/api/support',{action:'remove'}); $('settings-dialog').close(); }));
+$('manufacturer-start').addEventListener('click', () => act(() => api('/api/manufacturer/start',{})));
 $('test-start').addEventListener('click', () => act(() => api('/api/test/start',{})));
 $('test-stop').addEventListener('click', () => act(() => api('/api/test/stop',{})));
 async function download(name) {

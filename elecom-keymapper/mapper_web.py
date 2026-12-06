@@ -72,11 +72,16 @@ def elevated_support(action, settings=SETTINGS):
 
 
 class Application:
-    def __init__(self, settings=SETTINGS, shortcut=SHORTCUT, data_root=ROOT, read_only=False, verify=None):
+    def __init__(self, settings=SETTINGS, shortcut=SHORTCUT, data_root=ROOT, read_only=False, verify=None,
+                 manufacturer=None):
         self.settings, self.shortcut, self.data_root = Path(settings), Path(shortcut), Path(data_root)
         self.read_only = read_only
         # Resolved at construction so tests can substitute the installation check.
         self.verify = verify or verify_compatibility
+        # Provides manufacturer_running() and start_manufacturer(); tests substitute a fake.
+        if manufacturer is None:
+            import mapper_runtime as manufacturer
+        self.manufacturer = manufacturer
         self.lock = threading.RLock()
         self.plans = {}
         self.operation = None
@@ -123,6 +128,24 @@ class Application:
     def testing(self):
         return bool(self.observer and self.observer.is_alive())
 
+    def manufacturer_running(self):
+        """True or False; None when Windows does not allow the process check."""
+        try:
+            return bool(self.manufacturer.manufacturer_running())
+        except OSError:
+            return None
+
+    def start_manufacturer(self):
+        """The start button, and every launch of EX-G Launcher. Starts Mouse Assistant only
+        when it is not running, and never during an apply, which restarts it itself."""
+        with self.lock:
+            if self.read_only:
+                raise ValueError('検証モードではMouse Assistantを起動しません。')
+            if self.manufacturer_running():
+                return dict(started=False, running=True)
+            # No version check: starting Mouse Assistant is what the version notice asks for.
+            return self.start_operation('start', self.manufacturer.start_manufacturer, needs_compatibility=False)
+
     def state(self):
         with self.lock:
             self.drain()
@@ -168,6 +191,7 @@ class Application:
                 extended_missing=not ready and uses_extended_keys(doc),
                 driver_based=True, onboard=False, read_only=self.read_only, keys=KEYS,
                 catalog=[] if error else assignment_catalog(shortcuts),closing=self.closing,
+                manufacturer=dict(running=self.manufacturer_running()),
                 operation=deepcopy(self.operation), history=history,
                 test=dict(running=self.testing(), folder=str(self.last_test) if self.last_test else None,
                           events=list(self.events), held=self.held, summary=self.test_summary))
@@ -192,11 +216,11 @@ class Application:
             return dict(id=plan_id, changes=plan['changes'], restoring=plan.get('restoring', False),
                         support_ready=plan.get('support_ready', True), expires_seconds=600)
 
-    def start_operation(self, action, fn):
+    def start_operation(self, action, fn, needs_compatibility=True):
         if self.read_only:
             raise ValueError('検証モードでは実設定の変更を実行できません。')
         _, error = self.check_compatibility()
-        if error:
+        if error and needs_compatibility:
             raise ValueError(error)
         if self.busy() or self.testing():
             raise ValueError('別の処理または入力確認が実行中です。')
@@ -236,6 +260,8 @@ class Application:
                 if action not in ('install', 'remove'):
                     raise ValueError('対象外の操作です。')
                 return self.start_operation(action, lambda: elevated_support(action, self.settings))
+            if route == '/api/manufacturer/start':
+                return self.start_manufacturer()
             if route == '/api/test/start':
                 if self.busy() or self.testing():
                     raise ValueError('別の処理または入力確認が実行中です。')
@@ -344,23 +370,30 @@ def make_server(app, port=0):
     return server
 
 
-def request_shutdown(url):
-    """Ask a running server to exit. A busy one (apply in progress) refuses with HTTP 400."""
+def post_api(url, route):
+    """POST to a running server the way its browser page does (token and same origin)."""
     from urllib.request import Request, urlopen
     parts = urlsplit(url)
     origin = 'http://'+parts.netloc
-    request = Request(origin+'/api/shutdown', data=b'{}', method='POST', headers={
+    request = Request(origin+route, data=b'{}', method='POST', headers={
         'X-Mapper-Token': parts.fragment, 'Origin': origin, 'Content-Type': 'application/json'})
+    with urlopen(request, timeout=3) as response:
+        return json.load(response)
+
+
+def request_shutdown(url):
+    """Ask a running server to exit. A busy one (apply in progress) refuses with HTTP 400."""
     try:
-        with urlopen(request, timeout=3) as response:
-            return json.load(response).get('stopped') is True
+        return post_api(url, '/api/shutdown').get('stopped') is True
     except Exception:
         return False
 
 
-def reuse_server(runtime, open_browser, build=None):
+def reuse_server(runtime, open_browser, build=None, start_manufacturer=False):
     """Open the running instance. An idle instance still running older code is
-    stopped instead (returns False) so the launcher starts the updated files."""
+    stopped instead (returns False) so the launcher starts the updated files.
+    With start_manufacturer, the instance also starts Mouse Assistant if it is not
+    running; it refuses while busy, and an apply restarts Mouse Assistant anyway."""
     from urllib.request import Request, urlopen
     try:
         info = read_json(runtime)
@@ -374,6 +407,11 @@ def reuse_server(runtime, open_browser, build=None):
                 return False
         if build and health.get('build') != build and request_shutdown(info['url']):
             return False
+        if start_manufacturer:
+            try:
+                post_api(info['url'], '/api/manufacturer/start')
+            except Exception:
+                pass  # The page shows the stopped state and its start button.
         if open_browser:
             webbrowser.open(info['url'])
         return True
@@ -406,7 +444,7 @@ def main():
     runtime.parent.mkdir(exist_ok=True)
     deadline = time.monotonic()+10
     while True:
-        if reuse_server(runtime, not args.no_browser, BUILD):
+        if reuse_server(runtime, not args.no_browser, BUILD, start_manufacturer=not args.read_only):
             return
         instance_lock=acquire_instance_lock(runtime.with_suffix('.lock'))
         if instance_lock is not None:
@@ -418,6 +456,12 @@ def main():
         time.sleep(.2)
     app = Application(data_root=ROOT/'validation' if args.read_only else ROOT, read_only=args.read_only)
     server = make_server(app, args.port)
+    if not args.read_only:
+        # Mouse Assistant stays closed after, e.g., a cancelled Windows shutdown.
+        try:
+            app.start_manufacturer()  # Runs in the background; the page shows the result.
+        except (OSError, ValueError):
+            pass
     url = 'http://'+server.address+'/#'+server.token
     atomic_write(runtime,json_bytes(dict(url=url, pid=__import__('os').getpid(), read_only=args.read_only,
                                       started_utc=datetime.now(timezone.utc).isoformat())))

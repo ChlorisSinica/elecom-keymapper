@@ -1,4 +1,6 @@
-"""Lifecycle failures with subprocesses replaced; no actual app is stopped."""
+"""Lifecycle failures with subprocesses replaced; no actual app is stopped or started."""
+import os
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch,MagicMock
 import unittest
@@ -61,6 +63,42 @@ class LifecycleTests(unittest.TestCase):
              patch.object(mapper_runtime.subprocess,'run') as stop:
             with self.assertRaisesRegex(ValueError,'利用準備'):mapper_runtime.apply(dict(files=[],restoring=True,requires_support=True))
         self.assertEqual(stop.call_count,0)
+
+
+class ManufacturerStartTests(unittest.TestCase):
+    def test_only_the_installed_executable_in_this_session_counts(self):
+        target=str(mapper_runtime.INSTALL/'MouseAssistant.exe')
+        processes=[(10,1,target),(11,2,target),(12,1,r'C:\Other\MouseAssistant.exe'),
+                   (13,1,None),(14,1,target.upper()),(15,None,None)]
+        # 13: path hidden by Windows, counted so that a second copy is never started.
+        self.assertEqual(mapper_runtime.manufacturer_pids(processes,session=1),[10,13,14])
+
+    def test_live_process_query_finds_this_interpreter(self):
+        path=mapper_runtime.image_path(os.getpid())
+        self.assertTrue(path and Path(path).is_file())
+        found=mapper_runtime.processes_named(Path(path).name.upper())
+        self.assertIn((os.getpid(),mapper_runtime.session_of(os.getpid()),path),found)
+
+    def start(self,pids,exit_code=None,start_error=None):
+        process=MagicMock();process.poll.return_value=exit_code;process.returncode=exit_code
+        with patch.object(mapper_runtime,'manufacturer_pids',side_effect=pids),patch.object(mapper_runtime.time,'sleep'),\
+             patch.object(mapper_runtime.subprocess,'Popen',return_value=process,side_effect=start_error) as popen:
+            try:return mapper_runtime.start_manufacturer()
+            finally:self.popen=popen
+
+    def test_running_app_is_not_started_again(self):
+        self.assertFalse(self.start([[7]])['started'])
+        self.assertEqual(self.popen.call_count,0)
+
+    def test_start_runs_from_install_folder_and_confirms_the_process(self):
+        self.assertTrue(self.start([[],[8]])['started'])
+        self.assertEqual(self.popen.call_args.args[0],[str(mapper_runtime.INSTALL/'MouseAssistant.exe')])
+        self.assertEqual(self.popen.call_args.kwargs['cwd'],mapper_runtime.INSTALL)
+
+    def test_failed_starts_are_reported(self):
+        with self.assertRaisesRegex(RuntimeError,'終了コード 3'):self.start([[]],exit_code=3)
+        with self.assertRaisesRegex(RuntimeError,'確認できません'):self.start([[],[]])
+        with self.assertRaisesRegex(RuntimeError,'起動できません'):self.start([[]],start_error=OSError('missing'))
 
 
 if __name__=='__main__':unittest.main()

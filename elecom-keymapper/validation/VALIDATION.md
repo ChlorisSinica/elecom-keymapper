@@ -19,3 +19,10 @@
 - `launcher-wide.png`, `launcher-narrow.png`, `launcher-mobile.png`, `launcher-dark.png`: 更新した画面
 - [DESIGN-AND-BUG-AUDIT.md](DESIGN-AND-BUG-AUDIT.md): デザインの参照値と不具合・検証範囲の詳細
 - `shortcut.candidate.json`: コピー上の候補定義
+
+## 追記 2026-12-06 — Mouse Assistantの起動状態と「起動」ボタン
+
+- 自動テスト（`test_mapper` / `test_web` / `test_runtime`）: **59件成功**。プロセス判定（同じWindowsセッションでインストール先の `MouseAssistant.exe` と一致するか。パスを取得できないものは起動中として扱う）、起動失敗の検出、起動済みなら起動しないこと、設定の適用中・入力確認中・検証モードでは起動しないこと、既存サーバーを再利用する起動時の起動依頼を確認。
+- ブラウザ操作（Edge）: 停止中の表示と警告、「起動」ボタンで1回だけ起動されることを確認。1900 / 1440 / 943 / 390px幅で状態表示がヘッダー内に収まり、通知と重ならないことを確認（`launcher-manufacturer-stopped.png`, `launcher-manufacturer-mobile.png`）。メーカーアプリは偽物に置き換えた。
+- 実機: Mouse Assistant停止中に `EX-G Launcher.lnk` をエクスプローラーから実行し、1.4秒後に `MouseAssistant.exe` が通常権限・同じセッションで起動することを確認。Mouse Assistantのログは通常の起動時と同じ初期化で、設定画面のプロセスも通常どおり起動した。起動済みの状態でもう一度起動を依頼しても、2つ目は起動しない。
+- `browser_smoke.py` は変更前のコードでも5回中3回失敗する（設定ファイルを直接書き換える箇所や意図的な読み取りエラーの区間と、1秒ごとの再読込が重なるHTTP 400）。今回の変更とは別の、もともとある不安定さ。

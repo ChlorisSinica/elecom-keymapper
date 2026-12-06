@@ -91,3 +91,9 @@ th{font-size:.875rem;font-weight:500}.button-code{font-size:.8125rem}
  .palette-toolbar{padding:1rem .7rem .7rem}.search-box input{width:7rem}.palette-tools{gap:.35rem}
  .device-bottom>span{max-width:58%}.reset-button{padding:.5rem .6rem}
 }
+
+/* Mouse Assistant process status beside the connection label. */
+.device-header>div:first-child{min-width:0}.status-row{display:flex;flex-wrap:wrap;align-items:center;column-gap:.5rem}.status-row .connection{min-width:0}.status-action{flex-shrink:0}
+.notice{top:5.6rem}.online-dot.stopped{background:var(--accent)}.online-dot.unknown{background:#999}
+.status-action{border:0;border-radius:.3rem;background:var(--accent);color:#fff;font-size:.75rem;font-weight:600;line-height:1.5;padding:.1rem .75rem;margin:-.1rem 0}.status-action:hover:not(:disabled){filter:brightness(1.1)}
+@media(max-width:800px){.device-header{flex-wrap:wrap;align-content:flex-start}.device-header>div:first-child{display:contents}.device-header h1{order:1}.device-header .toolbar{order:2}.status-row{order:3;flex:1 0 100%;flex-wrap:nowrap}.status-row .connection{margin-top:.25rem;padding:.3rem .6rem;gap:.5rem}#manufacturer{flex-shrink:0}.notice{top:6.4rem}.status-row .connection>span:not(.online-dot){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}

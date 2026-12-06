@@ -17,6 +17,15 @@ from mapper_web import Application,make_server
 TOOLS=ROOT/'validation/python-tools'
 
 
+class StoppedManufacturer:
+    """Mouse Assistant replaced by a flag: shown as stopped until the page's start button."""
+    def __init__(self):self.running,self.starts=False,0
+    def manufacturer_running(self):return self.running
+    def start_manufacturer(self):
+        self.starts+=1;self.running=True
+        return dict(started=True,message='Mouse Assistantを起動しました。')
+
+
 def bundled_python():
     """The bundled Playwright needs greenlet's compiled module, e.g. _greenlet.cp312-win_amd64.pyd."""
     for path in (TOOLS/'greenlet').glob('_greenlet.cp3*-*.pyd'):
@@ -63,7 +72,8 @@ def main():
             copy2(SETTINGS/name,base/name);seed_reference_assignments(base/name)
         shortcut=base/'shortcut.json'
         shortcut.write_bytes(json_bytes(extend_shortcuts(read_json(SHORTCUT))))
-        app=Application(base,shortcut,base,read_only=False)
+        manufacturer=StoppedManufacturer()
+        app=Application(base,shortcut,base,read_only=False,manufacturer=manufacturer)
         def isolated_apply(plan):
             assert all(Path(f['path']).parent==base for f in plan['files'])
             backup=commit(plan,base/'backups')
@@ -80,6 +90,18 @@ def main():
                 expect(page.locator('[data-mouse-button]')).to_have_count(8)
                 expect(page.locator('[data-key="F24"]')).to_be_disabled()
                 expect(page.locator('html')).to_have_attribute('data-theme','light')
+                # Mouse Assistant stopped: status, warning and the start button.
+                expect(page.locator('#manufacturer-status')).to_have_text('Mouse Assistant 停止中')
+                expect(page.locator('#compatibility')).to_contain_text('Mouse Assistantが起動していない')
+                page.screenshot(path=str(validation/'launcher-manufacturer-stopped.png'))
+                page.locator('#manufacturer-start').click()
+                expect(page.locator('#manufacturer-status')).to_have_text('Mouse Assistant 動作中')
+                expect(page.locator('#manufacturer-start')).to_be_hidden()
+                expect(page.locator('#compatibility')).to_be_hidden()
+                expect(page.locator('#notice')).to_contain_text('Mouse Assistantを起動しました')
+                assert manufacturer.starts==1
+                page.locator('.notice-close').click()
+                checks.append('Stopped Mouse Assistant is shown with a warning; the start button starts it once')
                 page.mouse.move(1,1)
                 page.screenshot(path=str(validation/'launcher-wide.png'))
                 metrics['wide']=page.evaluate("""() => ({
@@ -264,11 +286,21 @@ def main():
                       } return null;
                     }""")
                     assert overlap is None,(name,overlap)
+                    header=page.evaluate("""() => ({header:document.querySelector('.device-header').getBoundingClientRect().toJSON(),
+                        status:document.querySelector('#manufacturer').getBoundingClientRect().toJSON()})""")
+                    assert header['status']['bottom']<=header['header']['bottom'] and header['status']['right']<=width,(name,header)
                     page.screenshot(path=str(validation/('launcher-'+name+'.png')),full_page=True)
                     metrics[name]=page.evaluate("""() => ({rootFont:getComputedStyle(document.documentElement).fontSize,
                         sidebar:document.querySelector('.sidebar').getBoundingClientRect().toJSON(),
                         palette:document.querySelector('.key-panel').getBoundingClientRect().toJSON()})""")
-                checks.append('Light/dark themes and 1900/1440/943/390px layouts')
+                manufacturer.running=False  # The stopped state must fit the header too.
+                expect(page.locator('#manufacturer-start')).to_be_visible()
+                header=page.evaluate("""() => ({header:document.querySelector('.device-header').getBoundingClientRect().toJSON(),
+                    status:document.querySelector('#manufacturer').getBoundingClientRect().toJSON(),
+                    button:document.querySelector('#manufacturer-start').getBoundingClientRect().toJSON()})""")
+                assert header['status']['bottom']<=header['header']['bottom'] and header['button']['right']<=390,header
+                page.screenshot(path=str(validation/'launcher-manufacturer-mobile.png'))
+                checks.append('Light/dark themes and 1900/1440/943/390px layouts, Mouse Assistant status inside the header')
                 assert not errors,errors
                 browser.close()
         finally:
