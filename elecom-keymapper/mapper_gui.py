@@ -247,7 +247,7 @@ class App:
         self.recognition.delete(*self.recognition.get_children())
         mains={r['name']:r['function'] for r in button_rows(profile,'main')}
         subs={r['name']:r['function'] for r in button_rows(profile,'sub')}
-        labels=dict(BUTTONS,Button1='左クリック',Button2='右クリック',WheelUp='ホイール上',WheelDown='ホイール下',TiltLeft='チルト左',TiltRight='チルト右')
+        labels=dict(BUTTONS,Button1='左クリック',Button2='右クリック',WheelUp='ホイール上',WheelDown='ホイール下')
         for name in mains:
             values=(f"{labels.get(name,name)} · {name}",describe_function(mains[name],profile,self.shortcuts)['label'],
                     describe_function(subs[name],profile,self.shortcuts)['label'] if name in subs else '設定なし')

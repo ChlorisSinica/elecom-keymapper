@@ -91,3 +91,5 @@ th{font-size:.875rem;font-weight:500}.button-code{font-size:.8125rem}
  .palette-toolbar{padding:1rem .7rem .7rem}.search-box input{width:7rem}.palette-tools{gap:.35rem}
  .device-bottom>span{max-width:58%}.reset-button{padding:.5rem .6rem}
 }
+/* Tilt callouts have no leader; keep their arrow mark where the button numbers are hidden. */
+.mouse-callout.tilt .number{display:grid}

@@ -16,6 +16,9 @@ def original_profile(pid=317,sync=True):
     for i in range(1,9):
         rows.append(dict(name=f'Button{i}',function=dict(number=256+i,meta='',pointer={'switch':5,'hold':.5},
             multi_key_id='',macro_key_id='',text_key_id='',launch_key_id='')))
+    for name,number in (('TiltLeft',263),('TiltRight',264)):
+        rows.append(dict(name=name,function=dict(number=number,meta='',pointer={'switch':5,'hold':.5},
+            multi_key_id='',macro_key_id='',text_key_id='',launch_key_id='')))
     return dict(version={'ma':'6.1.7'},mouse=dict(sync=sync,information=dict(vid=1390,pid=pid,rev=0),ma_enable=True),
                 profile=dict(select_id=PROFILE_ID,item=[dict(id=PROFILE_ID,name='Profile',button={'item':rows},
                     mode={'sub':{'button':{'item':deepcopy(rows)}}},macro={'item':[]},pointer_speed=5)]),
@@ -157,6 +160,16 @@ class MapperTests(unittest.TestCase):
         self.assertEqual(after['profile']['item'][0]['button']['item'][7]['function']['number'],FUNCTIONS['F24'])
         after['profile']['item'][0]['button']['item'][7]=deepcopy(before['profile']['item'][0]['button']['item'][7])
         self.assertEqual(after,before)
+
+    def test_tilt_can_be_assigned_on_both_layers(self):
+        before=original_profile()
+        after,changes=edit_profile(before,PROFILE_ID,'main',{'TiltLeft':'F23','TiltRight':'F24'})
+        rows={r['name']:r['function']['number'] for r in after['profile']['item'][0]['button']['item']}
+        self.assertEqual((rows['TiltLeft'],rows['TiltRight']),(FUNCTIONS['F23'],FUNCTIONS['F24']))
+        self.assertEqual([c['button'] for c in changes],['TiltLeft','TiltRight'])
+        after,_=edit_profile(before,PROFILE_ID,'sub',{'TiltLeft':'F22'})
+        sub={r['name']:r['function']['number'] for r in after['profile']['item'][0]['mode']['sub']['button']['item']}
+        self.assertEqual(sub['TiltLeft'],FUNCTIONS['F22'])
 
     def test_protected_buttons_and_invalid_keys_rejected(self):
         for assignment in ({'Button1':'F24'},{'DPI':'F24'},{'Button8':'F25'}):

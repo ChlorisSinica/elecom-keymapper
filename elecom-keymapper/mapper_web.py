@@ -24,7 +24,7 @@ from mapper_model import (ROOT, SETTINGS, SHORTCUT, WIRELESS, BLUETOOTH, BUTTONS
     verify_compatibility, prepare, restoration, atomic_write)
 
 LABELS = dict(BUTTONS, Button1='左クリック', Button2='右クリック',
-              WheelUp='ホイール上', WheelDown='ホイール下', TiltLeft='チルト左', TiltRight='チルト右')
+              WheelUp='ホイール上', WheelDown='ホイール下')
 
 
 def build_id(root=ROOT):
