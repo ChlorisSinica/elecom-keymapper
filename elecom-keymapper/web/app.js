@@ -68,11 +68,15 @@ function invalidate() {
 }
 // Button coordinates are from ELECOM's installed M-XGx50MB device definition,
 // relative to the center of its 650 × 550 setting image.
+// The tilt points (-24.6,-21.6 / -16.5,-22.2) sit beside the wheel, right under the
+// top-row callouts, so any leader to them would run behind another callout. Tilt
+// callouts are placed in the top corners with an arrow mark and no leader.
 const mouseLayout = [
   ['Button1',[-28.8,-25.6],8,27], ['Button6',[-33.7,-23.6],30,5],
   ['Button7',[-32.6,-17.8],51,5], ['Button5',[-32.3,-7.5],8,54],
   ['Button4',[-29.4,2],8,81], ['Button2',[-15.4,-28],76,27],
-  ['Button3',[-20.3,-22.9],43,88], ['Button8',[25.7,-12],76,72]
+  ['Button3',[-20.3,-22.9],43,88], ['Button8',[25.7,-12],76,72],
+  ['TiltLeft',null,8,5,'◀'], ['TiltRight',null,76,5,'▶']
 ];
 const svgNS = 'http://www.w3.org/2000/svg';
 function svgNode(tag, attrs) {
@@ -80,11 +84,12 @@ function svgNode(tag, attrs) {
   Object.entries(attrs).forEach(([k,v]) => node.setAttribute(k,v)); return node;
 }
 function buildMouse() {
-  for (const [name,point,x,y] of mouseLayout) {
+  for (const [name,point,x,y,mark] of mouseLayout) {
     const button = element('button', undefined, 'mouse-callout');
     button.dataset.mouseButton = name; button.style.left = x + '%'; button.style.top = y + '%';
     button.setAttribute('aria-pressed','false');
-    button.append(element('span',name.slice(6),'number'),element('span','','mapping'));
+    button.append(element('span',mark || name.slice(6),'number'),element('span','','mapping'));
+    if (mark) button.classList.add('tilt');
     button.addEventListener('click', () => { selectedButton = name; paintSelection(); });
     button.addEventListener('dragover', e => {
       if (canEdit(name) && e.dataTransfer.types.includes('application/x-elecom-key')) {
@@ -97,6 +102,7 @@ function buildMouse() {
       if (canEdit(name)) { selectedButton = name; assignKey(e.dataTransfer.getData('application/x-elecom-key')); }
     });
     $('mouse-buttons').append(button);
+    if (!point) continue;
     const endX = 275 + (50 + point[0]) * 4.5, endY = -54 + (50 + point[1]) * 3.81;
     const line = svgNode('path', {'class':'mouse-leader','data-leader':name});
     line.dataset.x = endX; line.dataset.y = endY;
@@ -109,11 +115,11 @@ function updateLeaders() {
   if (!matrix || tab !== 'assign') return;
   for (const [name,,x] of mouseLayout) {
     const button = document.querySelector('[data-mouse-button="' + name + '"]');
-    if (!button) continue;
+    const line = document.querySelector('[data-leader="' + name + '"]');
+    if (!button || !line) continue;
     const rect = button.getBoundingClientRect(), point = svg.createSVGPoint();
     point.x = x < 50 ? rect.right : rect.left; point.y = rect.y + rect.height / 2;
     const start = point.matrixTransform(matrix.inverse());
-    const line = document.querySelector('[data-leader="' + name + '"]');
     line.setAttribute('d','M' + start.x + ',' + start.y + ' H' + ((start.x + Number(line.dataset.x))/2) + ' L' + line.dataset.x + ',' + line.dataset.y);
   }
 }
@@ -147,8 +153,8 @@ function paintSelection() {
     button.setAttribute('aria-pressed', String(selectedButton === name));
     button.setAttribute('aria-label', name + ' ' + row.button_label + '：' + label + (pending.has(name) ? '（未保存）' : ''));
     button.title = row.button_label + ' · ' + row.label + (row.locked_reason ? ' · ' + row.locked_reason : row.editable ? '' : '（表示のみ）');
-    document.querySelector('[data-leader="' + name + '"]').classList.toggle('selected',selectedButton === name);
-    document.querySelector('[data-dot="' + name + '"]').classList.toggle('selected',selectedButton === name);
+    document.querySelector('[data-leader="' + name + '"]')?.classList.toggle('selected',selectedButton === name);
+    document.querySelector('[data-dot="' + name + '"]')?.classList.toggle('selected',selectedButton === name);
   }
   const row = rowFor(selectedButton), assignment = row && map.get(pending.get(row.name));
   $('selected-description').replaceChildren();

@@ -87,7 +87,9 @@ def main():
                 page.on('console',lambda message:errors.append(message.text) if message.type=='error' and not (expected_read_failure[0] and '400 (Bad Request)' in message.text) else None)
                 page.goto('http://'+server.address+'/#'+server.token)
                 expect(page.locator('#current-rows tr')).to_have_count(12)
-                expect(page.locator('[data-mouse-button]')).to_have_count(8)
+                expect(page.locator('[data-mouse-button]')).to_have_count(10)
+                for tilt in ('TiltLeft','TiltRight'):
+                    expect(page.locator(f'[data-mouse-button="{tilt}"]')).not_to_have_class(re.compile(r'\bprotected\b'))
                 expect(page.locator('[data-key="F24"]')).to_be_disabled()
                 expect(page.locator('html')).to_have_attribute('data-theme','light')
                 # Mouse Assistant stopped: status, warning and the start button.
@@ -130,6 +132,9 @@ def main():
                 assert metrics['wide']['sidebar']['width']>245
                 assert 72<metrics['wide']['keyboardKey']['width']<90
                 checks.append('Reference colors retained; larger text, Japanese UI font and tighter brand lettering')
+                page.locator('[data-mouse-button="TiltLeft"]').click()
+                expect(page.locator('#selection-hint')).to_contain_text('TiltLeft を選択中')
+                checks.append('Tilt left/right are shown on the mouse and editable')
                 page.locator('[data-mouse-button="Button8"]').click()
                 expect(page.locator('[data-key="preset:65330"]')).to_be_disabled()
                 page.locator('[data-category="extended"]').click()

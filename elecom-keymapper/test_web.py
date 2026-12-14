@@ -70,7 +70,7 @@ class BrowserServerTests(unittest.TestCase):
         result=self.request('/api/state')
         self.assertFalse(result['onboard'])
         self.assertTrue(result['read_only'])
-        self.assertEqual(len(result['profiles'][0]['layers']['main']),8)
+        self.assertEqual(len(result['profiles'][0]['layers']['main']),10)
         self.assertEqual(result['profiles'][0]['layers']['main'][0]['button_label'],'左クリック')
 
     def test_access_requires_token_and_same_origin(self):
@@ -192,7 +192,7 @@ class BrowserServerTests(unittest.TestCase):
         state=self.request('/api/state')
         self.assertFalse(state['compatible']);self.assertIn('6.1.7',state['compatibility_error'])
         self.assertEqual(state['ma_version'],'6.4.0')
-        self.assertEqual(len(state['profiles'][0]['layers']['main']),8)
+        self.assertEqual(len(state['profiles'][0]['layers']['main']),10)
         def changed():raise ValueError('pinned files changed')
         self.app.verify=changed
         self.assertEqual(self.request('/api/state')['compatibility_error'],'pinned files changed')

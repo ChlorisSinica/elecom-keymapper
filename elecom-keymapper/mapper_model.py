@@ -24,6 +24,8 @@ KEYS = tuple(f'F{i}' for i in range(13, 25))
 BUTTONS = {
     'Button3': 'ホイールクリック', 'Button4': '戻る', 'Button5': '進む',
     'Button6': '追加ボタン 1', 'Button7': '追加ボタン 2', 'Button8': '追加ボタン 3',
+    # The device definition has tilt: true and no invalid_button entries.
+    'TiltLeft': 'チルト左', 'TiltRight': 'チルト右',
 }
 KEEP = '変更しない'
 FUNCTIONS = {key: 0xFF00 + 96 + int(key[1:]) for key in KEYS}
